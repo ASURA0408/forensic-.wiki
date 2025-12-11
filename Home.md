@@ -7,4 +7,4 @@ Welcome to the forensic- wiki!
 
 ### 次の手法
 - png zsteg
-- jpg steghide wxtract -sf (ファイル名）
+- jpg steghide extract -sf (ファイル名）
