@@ -4,3 +4,7 @@ Welcome to the forensic- wiki!
 ### まず初歩的な tool　を使う
 - まず　exiftool　を使う
 - 次に　strings を使う
+
+### 次の手法
+- png zsteg
+- jpg steghide wxtract -sf (ファイル名）
